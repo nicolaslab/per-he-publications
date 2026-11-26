@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-23",
-  "total": 301,
+  "last_updated": "2026-11-26",
+  "total": 310,
   "publications": [
     {
       "title": "A critical analysis of the C-TEIR process for assessing practical physics methods",
@@ -111,6 +111,17 @@
       "is_per": true,
       "authors_full": "Wood, A. K.",
       "authors_display": "Wood, A. K."
+    },
+    {
+      "title": "Identifying student misconceptions in two-lens systems",
+      "year": "2026",
+      "journal": "Physics Education",
+      "type": "journal-article",
+      "doi": "10.1088/1361-6552/aeabe4",
+      "url": "https://doi.org/10.1088/1361-6552/aeabe4",
+      "is_per": true,
+      "authors_full": "Brock, R.; Philippaki, E.; Reid, C.",
+      "authors_display": "Brock, R.; Philippaki, E.; Reid, C."
     },
     {
       "title": "Investigating Choice of and Perceived Efficacy of Learning Strategies Used by STEM Students",
@@ -287,6 +298,17 @@
       "is_per": true,
       "authors_full": "Cramman, H.; Burnham, J. A. J.; Campbell, C. D.; Francis, N. J.; Smith, D. P.; Spagnoli, D.; Stewart, M. I.; Turner, I. J.",
       "authors_display": "Cramman, H.; Burnham, J. A. J.; Campbell, C. D. et al."
+    },
+    {
+      "title": "Evaluating an Optics Summer School for 17–18-year-old students: impacts on aspirations to undergraduate physics study from under-represented students",
+      "year": "2025",
+      "journal": "2025 IEEE Conference on Education and Training in Optics and Photonics (ETOP)",
+      "type": "conference-paper",
+      "doi": "10.1109/etop64842.2025.11030636",
+      "url": "https://doi.org/10.1109/etop64842.2025.11030636",
+      "is_per": true,
+      "authors_full": "Philippaki, E.; Boast, K.; Brock, R.",
+      "authors_display": "Philippaki, E.; Boast, K.; Brock, R."
     },
     {
       "title": "Evaluation of the National Creativity Collaboratives Pilot Programme: Full Research Report",
@@ -727,6 +749,17 @@
       "is_per": false,
       "authors_full": "Gunár, S.; Labrosse, N.; Luna, M.; Schmieder, B.; Heinzel, P.; Kucera, T. A.; Levens, P. J.; López Ariste, A.; Mackay, D. H.; Zapiór, M.",
       "authors_display": "Gunár, S.; Labrosse, N.; Luna, M. et al."
+    },
+    {
+      "title": "Physics Undergraduate Engagement & Student Identity at University",
+      "year": "2023",
+      "journal": "VICEPHEC 2023",
+      "type": "conference-poster",
+      "doi": null,
+      "url": "https://vicephec23.wordpress.com/wp-content/uploads/2023/08/c-swan-vicephec-2023-poster.pdf",
+      "is_per": true,
+      "authors_full": "Eva Philippaki",
+      "authors_display": "Eva Philippaki"
     },
     {
       "title": "Post-16 students’ experience of practical science during the COVID-19 pandemic and the impact on students’ self-efficacy in practical work",
@@ -1224,6 +1257,17 @@
       "authors_display": "Fox, M. F. J.; Pollard, B.; Ríos, L. et al."
     },
     {
+      "title": "Comparison of glistenings formation and their effect on forward light scatter between the Acrysof SN60WF and Eternity Natural Uni NW-60 intraocular lenses",
+      "year": "2020",
+      "journal": "BMJ Open Ophthalmology",
+      "type": "journal-article",
+      "doi": "10.1136/bmjophth-2019-000399",
+      "url": "https://doi.org/10.1136/bmjophth-2019-000399",
+      "is_per": false,
+      "authors_full": "Philippaki, E.; O'Brart, D. P.; Hull, C. C.",
+      "authors_display": "Philippaki, E.; O'Brart, D. P.; Hull, C. C."
+    },
+    {
       "title": "Creating a coupled multiple response assessment for modeling in lab courses",
       "year": "2020",
       "journal": "Physics Education Research Conference Proceedings",
@@ -1433,6 +1477,17 @@
       "authors_display": "Levens, P. J.; Labrosse, N."
     },
     {
+      "title": "Optical evaluation of new-design multifocal IOLs with extended depth of focus",
+      "year": "2019",
+      "journal": "Journal of the Optical Society of America A",
+      "type": "journal-article",
+      "doi": "10.1364/josaa.36.000759",
+      "url": "https://doi.org/10.1364/josaa.36.000759",
+      "is_per": false,
+      "authors_full": "Philippaki, E.; Gobin, L.; Mandoda, J.; Lamy, S.; Castignoles, F.",
+      "authors_display": "Philippaki, E.; Gobin, L.; Mandoda, J. et al."
+    },
+    {
       "title": "Spectral gradient of the thermal millimetre continuum as a diagnostic for optical thickness in the solar atmosphere (Corrigendum)",
       "year": "2019",
       "journal": "Astronomy and Astrophysics",
@@ -1464,6 +1519,17 @@
       "is_per": true,
       "authors_full": "Randles, C.; Overton, T.; Galloway, R.; Wallace, M.",
       "authors_display": "Randles, C.; Overton, T.; Galloway, R. et al."
+    },
+    {
+      "title": "Is bigger better? Glistenings, forward light scatter and visual performance",
+      "year": "2018",
+      "journal": "Acta Ophthalmologica",
+      "type": "journal-article",
+      "doi": "10.1111/aos.13972_190",
+      "url": "https://doi.org/10.1111/aos.13972_190",
+      "is_per": false,
+      "authors_full": "Eva Philippaki",
+      "authors_display": "Eva Philippaki"
     },
     {
       "title": "Learning from peer feedback on student-generated multiple choice questions: Views of introductory physics students",
@@ -2148,6 +2214,17 @@
       "authors_display": "Bates, S. P.; Galloway, R. K.; Riise, J. et al."
     },
     {
+      "title": "Association between grade of intraocular lens glistenings and in vitro forward light scatter.",
+      "year": "2014",
+      "journal": "",
+      "type": "conference-paper",
+      "doi": null,
+      "url": "https://iovs.arvojournals.org/article.aspx?articleid=2269200",
+      "is_per": false,
+      "authors_full": "Eva Philippaki",
+      "authors_display": "Eva Philippaki"
+    },
+    {
       "title": "Nonequilibrium fluctuation-dissipation relations for one- and two-particle correlation functions in steady-state quantum transport",
       "year": "2014",
       "journal": "Journal of Chemical Physics",
@@ -2190,6 +2267,17 @@
       "is_per": true,
       "authors_full": "Casey, M. M.; Bates, S. P.; Galloway, K. W.; Galloway, R. K.; Hardy, J. A.; Kay, A. E.; Kirsop, P.; McQueen, H. A.",
       "authors_display": "Casey, M. M.; Bates, S. P.; Galloway, K. W. et al."
+    },
+    {
+      "title": "Software for the Quantification of Glistenings in Intra-Ocular Lenses",
+      "year": "2014",
+      "journal": "World Congress on Engineering 2014",
+      "type": "conference-paper",
+      "doi": null,
+      "url": "http://www.iaeng.org/publication/WCE2014/WCE2014_pp34-38.pdf",
+      "is_per": false,
+      "authors_full": "Eva Philippaki",
+      "authors_display": "Eva Philippaki"
     },
     {
       "title": "Student-Generated Content: Enhancing learning through sharing multiple-choice questions",
@@ -2718,6 +2806,17 @@
       "is_per": false,
       "authors_full": "Gouttebroze, P.; Labrosse, N.",
       "authors_display": "Gouttebroze, P.; Labrosse, N."
+    },
+    {
+      "title": "Wavefront map analysis of single vision and progressive ophthalmic lenses",
+      "year": "2009",
+      "journal": "Acta Ophthalmologica",
+      "type": "journal-article",
+      "doi": "10.1111/j.1755-3768.2009.360.x",
+      "url": "https://doi.org/10.1111/j.1755-3768.2009.360.x",
+      "is_per": false,
+      "authors_full": "PHILIPPAKI, E.; PLAINIS, S.; PALLIKARIS, A.; PAPADIAMANTIS, A.; PALLIKARIS, I.",
+      "authors_display": "PHILIPPAKI, E.; PLAINIS, S.; PALLIKARIS, A. et al."
     },
     {
       "title": "Diagnostics of active and eruptive prominences through hydrogen and helium lines modelling",
