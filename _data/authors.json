@@ -42,6 +42,13 @@
     "per_count": 3
   },
   {
+    "name": "Helen Heath",
+    "orcid": "0000-0001-6576-9740",
+    "institution": "University of Bristol",
+    "pub_count": 2352,
+    "per_count": 1
+  },
+  {
     "name": "Mark Jones",
     "orcid": "0000-0001-6217-8574",
     "institution": "The Open Univesity",
@@ -82,6 +89,13 @@
     "institution": "University of Edinburgh",
     "pub_count": 0,
     "per_count": 0
+  },
+  {
+    "name": "Alison Voice",
+    "orcid": "0000-0002-9820-2166",
+    "institution": "University of Leeds",
+    "pub_count": 30,
+    "per_count": 1
   },
   {
     "name": "Anna Wood",
