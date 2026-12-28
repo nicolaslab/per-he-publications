@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-21",
-  "total": 2700,
+  "last_updated": "2026-12-28",
+  "total": 2701,
   "publications": [
     {
       "title": "A critical analysis of the C-TEIR process for assessing practical physics methods",
@@ -26883,8 +26883,8 @@
       "doi": "10.1007/s100529801017",
       "url": "https://research-information.bris.ac.uk/en/publications/9ae95c7e-902f-49fd-a925-ff8d9b8fdff0",
       "is_per": false,
-      "authors_full": "The ZEUS Collaboration; Breitweg et al., J.",
-      "authors_display": "The ZEUS Collaboration; Breitweg et al., J."
+      "authors_full": "Helen Heath",
+      "authors_display": "Helen Heath"
     },
     {
       "title": "Measurement of jet shapes in high $Q^{2}$ deep inelastic scattering at HERA",
@@ -28851,6 +28851,17 @@
       "type": "report",
       "doi": null,
       "url": "http://inspirehep.net/record/2906654",
+      "is_per": false,
+      "authors_full": "Helen Heath",
+      "authors_display": "Helen Heath"
+    },
+    {
+      "title": "Hyperon pair spin correlations in proton-proton and proton-lead collisions at LHC energies",
+      "year": null,
+      "journal": "",
+      "type": "journal-article",
+      "doi": null,
+      "url": "http://inspirehep.net/record/3246423",
       "is_per": false,
       "authors_full": "Helen Heath",
       "authors_display": "Helen Heath"
